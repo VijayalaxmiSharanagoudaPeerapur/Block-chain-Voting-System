@@ -1,0 +1,347 @@
+[
+    {
+        "name": "ABHISHEK",
+        "usn": "2SD24CS001",
+        "voted": false
+    },
+    {
+        "name": "AKSHAN UMESH SHETTY",
+        "usn": "2SD24CS003",
+        "voted": false
+    },
+    {
+        "name": "PATEL AKSHIL RAJESHKUMAR",
+        "usn": "2SD24CS005",
+        "voted": false
+    },
+    {
+        "name": "AMRUTAGOUDA SHANKARAGOUDA PATIL",
+        "usn": "2SD24CS008",
+        "voted": false
+    },
+    {
+        "name": "ANIRUDH SURESH",
+        "usn": "2SD24CS010",
+        "voted": false
+    },
+    {
+        "name": "ARYA DAMODAR SAOKAR",
+        "usn": "2SD24CS013",
+        "voted": false
+    },
+    {
+        "name": "BHAVANA MANJUNATH BHAT",
+        "usn": "2SD24CS014",
+        "voted": false
+    },
+    {
+        "name": "BRUHATI P MADINOOR",
+        "usn": "2SD24CS016",
+        "voted": false
+    },
+    {
+        "name": "CHINMAYEE SAJJAN",
+        "usn": "2SD24CS017",
+        "voted": false
+    },
+    {
+        "name": "FAZILA K ANI",
+        "usn": "2SD24CS019",
+        "voted": false
+    },
+    {
+        "name": "GURURAJAGOUDA",
+        "usn": "2SD24CS020",
+        "voted": false
+    },
+    {
+        "name": "HARSHAVARDHAN KOPPAL",
+        "usn": "2SD24CS022",
+        "voted": false
+    },
+    {
+        "name": "KARTIK BASAVARAJ NARAPPANAVAR",
+        "usn": "2SD24CS028",
+        "voted": false
+    },
+    {
+        "name": "KHUSHI S KUMAR",
+        "usn": "2SD24CS030",
+        "voted": false
+    },
+    {
+        "name": "KUSHAL ILLALU",
+        "usn": "2SD24CS032",
+        "voted": false
+    },
+    {
+        "name": "MADHUMITA MARUTI MUGALI",
+        "usn": "2SD24CS035",
+        "voted": false
+    },
+    {
+        "name": "MAITHILI S KYADIGUPPI",
+        "usn": "2SD24CS036",
+        "voted": false
+    },
+    {
+        "name": "MALLAPPA BIRADAR",
+        "usn": "2SD24CS037",
+        "voted": false
+    },
+    {
+        "name": "MANOJKUMAR C BALUTAGI",
+        "usn": "2SD24CS039",
+        "voted": false
+    },
+    {
+        "name": "MEDINI MATHAD",
+        "usn": "2SD24CS041",
+        "voted": false
+    },
+    {
+        "name": "MONISH S T",
+        "usn": "2SD24CS044",
+        "voted": false
+    },
+    {
+        "name": "NAMRATA ASHOK NYAMAGOUD",
+        "usn": "2SD24CS046",
+        "voted": false
+    },
+    {
+        "name": "NAVYASHREE SHETTI",
+        "usn": "2SD24CS049",
+        "voted": false
+    },
+    {
+        "name": "NISARGA MANKANI",
+        "usn": "2SD24CS050",
+        "voted": false
+    },
+    {
+        "name": "NISHA M AMBEKAR",
+        "usn": "2SD24CS051",
+        "voted": false
+    },
+    {
+        "name": "POORVA M SANKOJI",
+        "usn": "2SD24CS053",
+        "voted": false
+    },
+    {
+        "name": "PRAGATI GANAPATI VERNEKAR",
+        "usn": "2SD24CS057",
+        "voted": false
+    },
+    {
+        "name": "PRAJWAL SHANKAR REBBANNAVAR",
+        "usn": "2SD24CS059",
+        "voted": false
+    },
+    {
+        "name": "PRATEEK SHETTY",
+        "usn": "2SD24CS060",
+        "voted": false
+    },
+    {
+        "name": "PRAVEEN SOMALINGAPPA NILUGAL",
+        "usn": "2SD24CS062",
+        "voted": false
+    },
+    {
+        "name": "PRAVEEN TIRUPATI RATHOD",
+        "usn": "2SD24CS063",
+        "voted": false
+    },
+    {
+        "name": "RAKSHA S RAO",
+        "usn": "2SD24CS068",
+        "voted": false
+    },
+    {
+        "name": "ROOPA DHARMARAJ SANGANAL",
+        "usn": "2SD24CS071",
+        "voted": false
+    },
+    {
+        "name": "ROOPASHRI DALAVI",
+        "usn": "2SD24CS072",
+        "voted": false
+    },
+    {
+        "name": "RUKMINI TIMMANNA BANAGAR",
+        "usn": "2SD24CS073",
+        "voted": false
+    },
+    {
+        "name": "SAHAJ SANTOSHKUMAR HOLLALAGUNDI",
+        "usn": "2SD24CS075",
+        "voted": false
+    },
+    {
+        "name": "SAHANA NAGARAJ GUMMADI",
+        "usn": "2SD24CS077",
+        "voted": false
+    },
+    {
+        "name": "SANIYA R PINJAR",
+        "usn": "2SD24CS080",
+        "voted": true
+    },
+    {
+        "name": "SANJANA SANJAY PANDIT",
+        "usn": "2SD24CS082",
+        "voted": false
+    },
+    {
+        "name": "SHARADHI N SORTUR",
+        "usn": "2SD24CS085",
+        "voted": false
+    },
+    {
+        "name": "SHARATH R ARALIKATTI",
+        "usn": "2SD24CS087",
+        "voted": false
+    },
+    {
+        "name": "SHRADDHA SHAMBHU BHAT",
+        "usn": "2SD24CS089",
+        "voted": false
+    },
+    {
+        "name": "SHREYA D SOMAPUR",
+        "usn": "2SD24CS091",
+        "voted": false
+    },
+    {
+        "name": "SHREYA S PATIL",
+        "usn": "2SD24CS092",
+        "voted": false
+    },
+    {
+        "name": "SHREYANS SUJAY DUNDUR",
+        "usn": "2SD24CS094",
+        "voted": false
+    },
+    {
+        "name": "SUHANI SUKANTH SHETTY",
+        "usn": "2SD24CS101",
+        "voted": false
+    },
+    {
+        "name": "SUHAS S MADAGUNDI",
+        "usn": "2SD24CS102",
+        "voted": false
+    },
+    {
+        "name": "SWATI DUNDAPPA KARIGAR",
+        "usn": "2SD24CS106",
+        "voted": false
+    },
+    {
+        "name": "TEJASHWINI UDAY KOLI",
+        "usn": "2SD24CS111",
+        "voted": false
+    },
+    {
+        "name": "THYAGARJUN R PAMAPURAM",
+        "usn": "2SD24CS112",
+        "voted": false
+    },
+    {
+        "name": "UJWAL SHET",
+        "usn": "2SD24CS113",
+        "voted": false
+    },
+    {
+        "name": "VEDA VASANT NAYAK",
+        "usn": "2SD24CS118",
+        "voted": false
+    },
+    {
+        "name": "VEDANTHA K SHETTY",
+        "usn": "2SD24CS120",
+        "voted": false
+    },
+    {
+        "name": "VIJAYAKUMAR",
+        "usn": "2SD24CS122",
+        "voted": false
+    },
+    {
+        "name": "VIJAYALAXMI SHARANAGOUDA PEERAPUR",
+        "usn": "2SD24CS123",
+        "voted": true
+    },
+    {
+        "name": "VIKASH PANDEY",
+        "usn": "2SD24CS125",
+        "voted": false
+    },
+    {
+        "name": "VRUSHABH SHAMBHULINGAYYA HEMAGIRIMATH",
+        "usn": "2SD24CS127",
+        "voted": false
+    },
+    {
+        "name": "ZAYAN CHITTEWALE",
+        "usn": "2SD24CS129",
+        "voted": false
+    },
+    {
+        "name": "MOHAMMED AREEB KITTUR",
+        "usn": "2SD25CS404",
+        "voted": false
+    },
+    {
+        "name": "PUSHPA GURAYYA HIREMATH",
+        "usn": "2SD25CS406",
+        "voted": false
+    },
+    {
+        "name": "K KARTHIK",
+        "usn": "2SD25CS402",
+        "voted": false
+    },
+    {
+        "name": "SHAHID AHMED S AKKI",
+        "usn": "2SD25CS403",
+        "voted": false
+    },
+    {
+        "name": "LAKSHMI HANUMANTAPPA BILEYALI",
+        "usn": "2SD25CS403",
+        "voted": false
+    },
+    {
+        "name": "HARSHAVARDHAN PARASHURAM SHIDLING",
+        "usn": "2SD25CS400",
+        "voted": false
+    },
+    {
+        "name": "CHINMAY BUDIHAL",
+        "usn": "2SD25CS400",
+        "voted": false
+    },
+    {
+        "name": "PRIYANKA WALIKAR",
+        "usn": "2SD25CS133",
+        "voted": false
+    },
+    {
+        "name": "ADITYA N BADAD",
+        "usn": "2SD25CS122",
+        "voted": false
+    },
+    {
+        "name": "SNEHAL P SHETTY",
+        "usn": "2SD25CS131",
+        "voted": false
+    },
+    {
+        "name": "SAKSHI N VYASAMUDRA",
+        "usn": "2SD25CS132",
+        "voted": false
+    }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul",
+    "gender": "M",
+    "symbol": "🌟",
+    "photo": "assets/cand4.png"
+  },
+  {
+    "id": 2,
+    "name": "Sneha",
+    "gender": "F",
+    "symbol": "🔥",
+    "photo": "assets/cand2.png"
+  },
+  {
+    "id": 3,
+    "name": "Arjun",
+    "gender": "M",
+    "symbol": "⚡",
+    "photo": "assets/cand3.png"
+  },
+  {
+    "id": 4,
+    "name": "Priya",
+    "gender": "F",
+    "symbol": "🌸",
+    "photo": "assets/cand1.png"
+  }
+]
