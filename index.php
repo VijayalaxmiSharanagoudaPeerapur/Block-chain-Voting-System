@@ -19,7 +19,7 @@
     <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Blockchain Icon" class="floating-icon icon-2">
     <img src="https://cdn-icons-png.flaticon.com/512/2830/2830284.png" alt="Security Icon" class="floating-icon icon-3">
 <img src="assets/voting_logo.jpeg" alt="Voting Logo" alt="Blockchain Icon" class="floating-icon icon-1">-->
-<img src="assets/college_logo.png" alt="College Logo" class="logo-img" style="margin-bottom: 0;">
+<!--<img src="assets\images.png" alt="College Logo" class="logo-img" style="margin-bottom: 0; width: 500px; ">-->
     <div class="glass-container">
         <div style="display: flex; justify-content: center; align-items: center; gap: 20px; margin-bottom: 20px;">
            <!-- <img src="assets/college_logo.png" alt="College Logo" class="logo-img" style="margin-bottom: 0;">-->

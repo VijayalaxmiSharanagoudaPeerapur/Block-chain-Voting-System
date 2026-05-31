@@ -48,5 +48,27 @@ if ($action === 'update_settings') {
     exit;
 }
 
+if ($action === 'delete_student') {
+    $usn = $_POST['usn'] ?? '';
+    $students = json_decode(file_get_contents('../data/students.json'), true);
+    $students = array_values(array_filter($students, function($s) use ($usn) {
+        return $s['usn'] !== $usn;
+    }));
+    file_put_contents('../data/students.json', json_encode($students, JSON_PRETTY_PRINT));
+    echo json_encode(["status" => "success", "message" => "Student deleted"]);
+    exit;
+}
+
+if ($action === 'delete_candidate') {
+    $id = (int)($_POST['id'] ?? 0);
+    $candidates = json_decode(file_get_contents('../data/candidates.json'), true);
+    $candidates = array_values(array_filter($candidates, function($c) use ($id) {
+        return (int)$c['id'] !== $id;
+    }));
+    file_put_contents('../data/candidates.json', json_encode($candidates, JSON_PRETTY_PRINT));
+    echo json_encode(["status" => "success", "message" => "Candidate deleted"]);
+    exit;
+}
+
 echo json_encode(["status" => "error", "message" => "Invalid action"]);
 ?>

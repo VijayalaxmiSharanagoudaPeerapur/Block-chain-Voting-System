@@ -87,10 +87,113 @@ $settings = json_decode(file_get_contents('data/settings.json'), true);
                     <?php endforeach; ?>
                 </tbody>
             </table>
+        <!-- Student List -->
+        <div style="margin-top: 30px; text-align: left; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 10px; overflow-x: auto;">
+            <h3>👥 Registered Students</h3>
+            <table id="studentTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>USN</th>
+                        <th>Voted</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <?php foreach($students as $i => $stu): ?>
+                    <tr id="stu-row-<?php echo htmlspecialchars($stu['usn']); ?>">
+                        <td><?php echo $i + 1; ?></td>
+                        <td><?php echo htmlspecialchars($stu['name']); ?></td>
+                        <td><?php echo htmlspecialchars($stu['usn']); ?></td>
+                        <td><?php echo $stu['voted'] ? '✅ Yes' : '❌ No'; ?></td>
+                        <td>
+                            <button onclick="deleteStudent('<?php echo htmlspecialchars($stu['usn']); ?>')"
+                                style="background: linear-gradient(45deg,#ff0844,#ff6b6b); color:#fff; border:none; padding:6px 14px; border-radius:20px; cursor:pointer; font-size:0.85rem; font-weight:600;">
+                                🗑 Delete
+                            </button>
+                        </td>
+                    </tr>
+                    <?php endforeach; ?>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Candidate List -->
+        <div style="margin-top: 30px; text-align: left; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 10px; overflow-x: auto;">
+            <h3>🏅 Registered Candidates</h3>
+            <table id="candidateTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Symbol</th>
+                        <th>Gender</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <?php foreach($candidates as $i => $cand): ?>
+                    <tr id="cand-row-<?php echo (int)$cand['id']; ?>">
+                        <td><?php echo $i + 1; ?></td>
+                        <td><?php echo htmlspecialchars($cand['name']); ?></td>
+                        <td><?php echo htmlspecialchars($cand['symbol']); ?></td>
+                        <td><?php echo isset($cand['gender']) ? ($cand['gender'] === 'M' ? '👦 Boy' : '👧 Girl') : 'N/A'; ?></td>
+                        <td>
+                            <button onclick="deleteCandidate(<?php echo (int)$cand['id']; ?>, '<?php echo htmlspecialchars($cand['name']); ?>')"
+                                style="background: linear-gradient(45deg,#ff0844,#ff6b6b); color:#fff; border:none; padding:6px 14px; border-radius:20px; cursor:pointer; font-size:0.85rem; font-weight:600;">
+                                🗑 Delete
+                            </button>
+                        </td>
+                    </tr>
+                    <?php endforeach; ?>
+                </tbody>
+            </table>
         </div>
     </div>
-    
+
     <div id="toast"></div>
     <script src="js/main.js"></script>
+    <script>
+        function deleteStudent(usn) {
+            if (!confirm('Delete student with USN: ' + usn + '?')) return;
+            const fd = new FormData();
+            fd.append('action', 'delete_student');
+            fd.append('usn', usn);
+            fetch('api/admin_actions.php', { method: 'POST', body: fd })
+                .then(r => r.json())
+                .then(data => {
+                    const toast = document.getElementById('toast');
+                    toast.innerText = data.message;
+                    toast.style.backgroundColor = data.status === 'success' ? '#4CAF50' : '#f44336';
+                    toast.className = 'show';
+                    setTimeout(() => { toast.className = toast.className.replace('show',''); }, 3000);
+                    if (data.status === 'success') {
+                        const row = document.getElementById('stu-row-' + usn);
+                        if (row) row.remove();
+                    }
+                });
+        }
+
+        function deleteCandidate(id, name) {
+            if (!confirm('Delete candidate: ' + name + '?')) return;
+            const fd = new FormData();
+            fd.append('action', 'delete_candidate');
+            fd.append('id', id);
+            fetch('api/admin_actions.php', { method: 'POST', body: fd })
+                .then(r => r.json())
+                .then(data => {
+                    const toast = document.getElementById('toast');
+                    toast.innerText = data.message;
+                    toast.style.backgroundColor = data.status === 'success' ? '#4CAF50' : '#f44336';
+                    toast.className = 'show';
+                    setTimeout(() => { toast.className = toast.className.replace('show',''); }, 3000);
+                    if (data.status === 'success') {
+                        const row = document.getElementById('cand-row-' + id);
+                        if (row) row.remove();
+                    }
+                });
+        }
+    </script>
 </body>
 </html>

@@ -30,6 +30,7 @@ if ($action === 'student_login') {
             echo json_encode(["status" => "error", "message" => "ALREADY VOTED"]);
         } else {
             echo json_encode(["status" => "success", "message" => "Login successful"]);
+
         }
     } else {
         echo json_encode(["status" => "error", "message" => "Invalid Name or USN"]);
@@ -46,8 +47,10 @@ if ($action === 'admin_login') {
     if ($settings['admin_username'] === $username && $settings['admin_password'] === $password) {
         $_SESSION['admin_logged_in'] = true;
         echo json_encode(["status" => "success", "message" => "Admin Login successful"]);
+        
     } else {
         echo json_encode(["status" => "error", "message" => "Invalid Admin Credentials"]);
+
     }
     exit;
 }

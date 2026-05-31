@@ -36,9 +36,6 @@ $girls = array_filter($candidates, function($c) { return isset($c['gender']) && 
     <div class="glass-container" style="max-width: 900px; padding: 30px;">
         <h2>Select Your Class Representatives</h2>
         
-        <?php if (!$isActive): ?>
-            <div class="timer-box">Voting Closed</div>
-        <?php else: ?>
             <div class="timer-box" id="timerDisplay">Loading Timer...</div>
             <div class="timer-box" id="sessionTimerDisplay" style="border-color: orange; color: #ffa500; background: rgba(255, 165, 0, 0.1);">⏱ Time Left to Vote: 02:00</div>
             
@@ -70,13 +67,8 @@ $girls = array_filter($candidates, function($c) { return isset($c['gender']) && 
 
             <div class="submit-btn-container">
                 <button class="btn btn-blue submit-btn" id="submitVotesBtn">Submit Votes</button>
+                 <a href="index.php" style="color: #ccc; display: block; margin-top: 15px; text-decoration: none;">⬅ Back to Home</a>
             </div>
-        <?php endif; ?>
-            </div>
-        </form>
-        <a href="index.php" style="color: #ccc; display: block; margin-top: 15px; text-decoration: none;">⬅ Back to Home</a>
-    </div>
-
     </div>
     
     <div id="toast"></div>

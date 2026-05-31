@@ -2,7 +2,7 @@
     {
         "name": "ABHISHEK",
         "usn": "2SD24CS001",
-        "voted": false
+        "voted": true
     },
     {
         "name": "AKSHAN UMESH SHETTY",
@@ -67,7 +67,7 @@
     {
         "name": "KHUSHI S KUMAR",
         "usn": "2SD24CS030",
-        "voted": false
+        "voted": true
     },
     {
         "name": "KUSHAL ILLALU",
@@ -117,7 +117,7 @@
     {
         "name": "NISARGA MANKANI",
         "usn": "2SD24CS050",
-        "voted": false
+        "voted": true
     },
     {
         "name": "NISHA M AMBEKAR",
@@ -340,8 +340,8 @@
         "voted": false
     },
     {
-        "name": "SAKSHI N VYASAMUDRA",
-        "usn": "2SD25CS132",
+        "name": "Vijayalaxmi Peerapur",
+        "usn": "2SD24CS123",
         "voted": false
     }
 ]
