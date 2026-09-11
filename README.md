@@ -229,7 +229,7 @@ Install:
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Block-chain-Voting-System.git
+git clone https://github.com/VijayalaxmiSharanagoudaPeerapur/Block-chain-Voting-System.git
 ```
 
 ### Step 2 — Move the Project
